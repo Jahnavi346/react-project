@@ -1,0 +1,15 @@
+import React from 'react'
+import { useRouteError } from 'react-router-dom'
+
+const Error = () => {
+    const err = useRouteError();
+    return (
+        <div className='error-component'>
+            <h2>Oops!!!</h2>
+            <h3>Something Went Wrong</h3>
+            <h4>{err.status}: {err.statusText}</h4>
+        </div>
+    )
+}
+
+export default Error
